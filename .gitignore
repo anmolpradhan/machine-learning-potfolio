@@ -1,0 +1,45 @@
+# Data files
+*.csv
+*.json
+*.xlsx
+*.parquet
+data/raw/
+data/external/
+
+# Model files
+*.pkl
+*.h5
+*.pt
+*.pth
+models/large_models/
+
+# Jupyter Notebook checkpoints
+.ipynb_checkpoints/
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+env/
+venv/
+ENV/
+
+# OS
+.DS_Store
+Thumbs.db
+
+# IDE
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Logs
+*.log
+logs/
+
+# Virtual environments
+ml_env/
+myenv/
